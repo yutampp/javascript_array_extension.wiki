@@ -10,7 +10,7 @@
 * Array.prototype.last
 * Array.prototype.append
 * Array.prototype.preppend
-* Array.prototype.dft= function() {
+* Array.prototype.dft
 * Array.prototype.reverse_dft
 * Array.prototype.multiply
 * Array.prototype.amplifier
@@ -58,5 +58,5 @@
 * Array.prototype.random
 * Array.prototype.shuffle
 
-# 今後の予定
-新機能の実装予定など
+# Todo
+特になし
